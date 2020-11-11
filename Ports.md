@@ -2,8 +2,8 @@
 This page contains information about all ports available for Dennix. All patches and the installation script are available at https://github.com/dennis95/dennix-ports.
 
 ## bim
-**Version:** 2.6.1  
-**Release date:** 2020-02-18
+**Version:** 2.6.2  
+**Release date:** 2020-11-10
 
 A text editor originally written for ToaruOs.
 
