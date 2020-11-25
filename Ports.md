@@ -8,7 +8,7 @@ This page contains information about all ports available for Dennix. All patches
 A text editor originally written for ToaruOs.
 
 - Relies on `PATH_MAX`.
-- This `install-strip` target uses `install -s` which invokes `strip` which is for the build system instead of the host.
+- The `install-strip` target uses `install -s` which invokes `strip` which is for the build system instead of the host.
 
 ## binutils
 **Version:** 2.34  
@@ -18,9 +18,6 @@ A text editor originally written for ToaruOs.
 A fork of binutils with Dennix support.
 
 - Patched to add a Dennix target.
-- Patched to not use `chown`. (not needed anymore)
-- Patched to not use `atof`. (not needed anymore)
-- Patched to not use `.init_array`/`.fini_array`. This can be removed after 0.6 release.
 - Inclusions of `<memory.h>` and `<sys/param.h>`.
 
 ## dxcompress
@@ -44,11 +41,8 @@ A fork of GCC with Dennix support.
 - Patched to allow installing libstdc++ separately.
 - Cannot properly detect endianness when cross-compiling a C++ program to Dennix. This is actually a bug in autoconf (fixed upstream).
   Patched to assume that Dennix is always little-endian.
-- For backward compatibility patched to find headers in `/usr/include`. This can be removed.
-- For backward compatibility patched to work with missing `<limits.h>`. This can be removed.
 - Uses `putenv`.
 - Provides a `<float.h>` with an incorrect `FLT_ROUNDS` definition. Patched to use the libm header instead.
-- When we switch to using `.init_array`/`.fini_array`, gcc will need to be patched for it.
 
 ## libarchive
 **Version:** 3.4.2  
