@@ -37,7 +37,7 @@ It also provides the `gzip` and `xz` utilities.
 A fork of GCC with Dennix support.
 
 - Patched to add a Dennix target.
-- Patched to provide a `__SIZE_TYPE__` builtin define.
+- Patched to provide a `__SSIZE_TYPE__` builtin define.
 - Patched to allow installing libstdc++ separately.
 - Cannot properly detect endianness when cross-compiling a C++ program to Dennix. This is actually a bug in autoconf (fixed upstream).
   Patched to assume that Dennix is always little-endian.
@@ -110,6 +110,19 @@ GNU make.
 - Patched to not use `pathconf`. This can be removed.
 - Patched gnulib `getdtablesize`. This can probably be removed.
 - Uses POSIX advisory locks. (patched)
+
+## ncurses
+**Version:** 6.2  
+**Release date:** 2021-02-12
+
+- Uses an ancient autoconf version.
+- Handles feature test macros incorrectly.
+- Included `<sys/signal.h>` instead of `<signal.h>` in a configure check.
+- Missing `<time.h>` include.
+- Uses `isascii`.
+- Contains a buffer overflow (off-by-one) in `infocmp.c` (patched).
+- Added a `dennix` entry in the terminfo database.
+- There might still be issues with this port. Not all test programs worked properly. The reason for this still needs to be investigated. It might be that these tests relied on some terminal features that we don't have yet.
 
 ## nyancat
 **Version:** 1.5.2  
