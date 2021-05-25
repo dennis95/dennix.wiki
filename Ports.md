@@ -111,6 +111,14 @@ GNU make.
 - Patched gnulib `getdtablesize`. This can probably be removed.
 - Uses POSIX advisory locks. (patched)
 
+## nano
+**Version:** 5.7  
+**Release date:** 2021-04-29  
+**Dependencies:** libz, ncurses
+
+- Uses `strncasecmp` without including `<strings.h>`.
+- Uses `P_tmpdir`.
+
 ## ncurses
 **Version:** 6.2  
 **Release date:** 2021-02-12
@@ -118,6 +126,7 @@ GNU make.
 - Uses an ancient autoconf version.
 - Handles feature test macros incorrectly.
 - Included `<sys/signal.h>` instead of `<signal.h>` in a configure check.
+- Assumes that an operating system cannot have `TIOCGWINSZ` without `TIOCSWINSZ`.
 - Missing `<time.h>` include.
 - Uses `isascii`.
 - Contains a buffer overflow (off-by-one) in `infocmp.c` (patched).
