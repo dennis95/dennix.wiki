@@ -82,6 +82,15 @@ XZ utils usually also provides the `xz` utility, but on Dennix this is handled b
 
 - Fails to properly detect cross-compilation unless `--build` is given explicitly.
 
+## libSDL2
+**Version:** 2.0.14  
+**Release date:** 2020-12-21
+
+- Installs a `sdl2-config` program by default.
+- Dynamic linking can only be disabled by patching a header.
+- Assumes that unix systems have a `xdg-open` program.
+- Added a `libdxui` backend.
+
 ## libstdc++
 **Version:** 9.3.0  
 **Release date:** 2020-03-12
