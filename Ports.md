@@ -20,6 +20,25 @@ A fork of binutils with Dennix support.
 - Patched to add a Dennix target.
 - Inclusions of `<memory.h>` and `<sys/param.h>`.
 
+## crispy-doom
+**Version:** 5.10.1  
+**Release date:** 2021-03-24  
+**Dependencies:** doom-shareware, libSDL2, libSDL2_mixer, libz
+
+A limit-removing enhanced-resolution Doom source port.
+
+- Uses `putenv`.
+- Leaves the alpha value uninitialized when setting a color palette.
+- Patched to disable the network functionality.
+
+## doom-shareware
+**Version:** 1.9  
+**Release date:** 1995-02-01
+
+The first episode of DOOM.
+
+- If you happen to own a copy of DOOM you can play the full version by copying your DOOM.WAD into `/share/games/doom`.
+
 ## dxcompress
 **Version:** 1.0  
 **Release date:** 2020-10-31  
@@ -90,6 +109,13 @@ XZ utils usually also provides the `xz` utility, but on Dennix this is handled b
 - Dynamic linking can only be disabled by patching a header.
 - Assumes that unix systems have a `xdg-open` program.
 - Added a `libdxui` backend.
+
+## libSDL2_mixer
+**Version:** 2.0.4  
+**Release date:** 2018-10-28  
+**Dependencies:** libSDL2
+
+An audio library on an OS without audio.
 
 ## libstdc++
 **Version:** 9.3.0  
