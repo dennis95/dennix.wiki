@@ -30,7 +30,7 @@ This page documents how Dennix configures hardware devices and which features ar
   - **Otherwise if** the ATA controller supports MSI **then** the ATA channels operate in PCI native mode using MSI
   - **Otherwise if** both ATA channels support switching to ISA compatibility mode **then** the ATA channels operate in ISA compatibility mode
   - **Otherwise** the ATA controller is unsupported
-- Reads and writes are currently performed as PIO transfers (this will be changed to DMA transfers in the future)
+- Reads and writes are always performed as DMA transfers
 
 ## BGA
 - When a BGA device is available it is used to allow changing the display resolution
