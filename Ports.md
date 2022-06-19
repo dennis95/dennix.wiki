@@ -13,7 +13,7 @@ A text editor originally written for ToaruOs.
 ## binutils
 **Version:** 2.34  
 **Release date:** 2020-02-01  
-**Dependencies:** libz
+**Dependencies:** gettext-runtime, libz
 
 A fork of binutils with Dennix support.
 
@@ -51,7 +51,7 @@ It also provides the `gzip` and `xz` utilities.
 ## gcc
 **Version:** 9.3.0  
 **Release date:** 2020-03-12  
-**Dependencies:** binutils, libmpc, libstdc++
+**Dependencies:** binutils, gettext-runtime, libmpc, libstdc++
 
 A fork of GCC with Dennix support.
 
@@ -62,6 +62,18 @@ A fork of GCC with Dennix support.
   Patched to assume that Dennix is always little-endian.
 - Uses `putenv`.
 - Provides a `<float.h>` with an incorrect `FLT_ROUNDS` definition. Patched to use the libm header instead.
+
+## gettext-runtime
+**Version:** 0.21  
+**Release date:** 2020-07-27  
+**Dependencies:** libiconv
+
+This provides the `gettext` functions and utilities.
+
+- This is going to be standardized in POSIX.1-202x.
+- We should ideally implement this ourselves.
+- The implementation is not namespace-clean.
+- This port will need some modifications for strict conformance to POSIX.1-202x.
 
 ## libarchive
 **Version:** 3.4.2  
@@ -78,6 +90,15 @@ A library for cpio and tar archives. Also provides the `cpio` and `tar` utilitie
 ## libgmp
 **Version:** 6.1.2  
 **Release date:** 2016-12-19
+
+## libiconv
+**Version:** 1.17  
+**Release date:** 2022-05-15
+
+- Provides implementation of the `<iconv.h>` header, which is part of POSIX.
+- We should ideally implement this ourselves, but it is unclear how this should be done.
+- The implementation is not namespace-clean.
+- All supported codesets are part of the library and thus get linked into every program that wants to use `iconv`.
 
 ## liblzma
 **Version:** 5.2.5  
@@ -136,7 +157,8 @@ This is Sortix libz.
 
 ## make
 **Version:** 4.3  
-**Release date:** 2020-01-19
+**Release date:** 2020-01-19  
+**Dependencies:** gettext-runtime
 
 GNU make.
 
@@ -149,7 +171,7 @@ GNU make.
 ## nano
 **Version:** 5.7  
 **Release date:** 2021-04-29  
-**Dependencies:** libz, ncurses
+**Dependencies:** gettext-runtime, libz, ncurses
 
 - Uses `strncasecmp` without including `<strings.h>`.
 - Uses `P_tmpdir`.
