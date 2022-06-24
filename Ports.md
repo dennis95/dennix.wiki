@@ -75,6 +75,15 @@ This provides the `gettext` functions and utilities.
 - The implementation is not namespace-clean.
 - This port will need some modifications for strict conformance to POSIX.1-202x.
 
+## less
+**Version:** 590  
+**Release date:** 2021-07-10  
+**Dependencies:** ncurses
+
+This provides `less` and the POSIX `more` utility.
+
+- Used `realpath` with second argument non-null. (patched)
+
 ## libarchive
 **Version:** 3.4.2  
 **Release date:** 2020-02-11  
