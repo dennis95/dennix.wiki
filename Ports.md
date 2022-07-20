@@ -208,3 +208,11 @@ Nyancat in a terminal!
 - Makefile does not use `DESTDIR`. (patched)
 - Patched to not rely on `SIGWINCH`. (not needed anymore)
 - Patched to not print floating point numbers.
+
+## sed
+**Version:** 4.8  
+**Release date:** 2020-01-15  
+**Dependencies:** gettext-runtime
+
+- Tries to build gnulib-tests as part of the main build which fails. (patched)
+- `isascii()` used in `lib/regex_internal.c`.
