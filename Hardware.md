@@ -32,5 +32,9 @@ This page documents how Dennix configures hardware devices and which features ar
   - **Otherwise** the ATA controller is unsupported
 - Reads and writes are always performed as DMA transfers
 
+## AHCI
+- AHCI controllers that do not support 64-bit addressing are unsupported
+- AHCI devices that do not support LBA48 are unsupported
+
 ## BGA
 - When a BGA device is available it is used to allow changing the display resolution
