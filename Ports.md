@@ -75,6 +75,14 @@ This provides the `gettext` functions and utilities.
 - The implementation is not namespace-clean.
 - This port will need some modifications for strict conformance to POSIX.1-202x.
 
+## grep
+**Version:** 3.7  
+**Release date:** 2021-08-14  
+**Dependencies:** gettext-runtime
+
+- Tries to build gnulib-tests as part of the main build which fails. (patched)
+- Assumes that `fnmatch()` is broken when cross-compiling despite `--enable-cross-guesses=risky`.
+
 ## less
 **Version:** 590  
 **Release date:** 2021-07-10  
