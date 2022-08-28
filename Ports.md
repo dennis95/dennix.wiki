@@ -1,6 +1,16 @@
 # Ports
 This page contains information about all ports available for Dennix. All patches and the installation script are available at https://github.com/dennis95/dennix-ports.
 
+## awk
+**Version:** 5.1.1  
+**Release date:** 2021-10-28  
+**Dependencies:** gettext-runtime libmpfr
+
+- Provides internet sockets to awk script, but we do not have internet sockets.
+- `io.c` includes `<sys/select.h>` only if sockets are available but uses `select` even when sockets are not supported.
+- Unconditionally uses its own implementation of `getopt` and causes a conflict with libc `getopt`.
+- Uses `isascii`.
+
 ## bim
 **Version:** 2.6.2  
 **Release date:** 2020-11-10
