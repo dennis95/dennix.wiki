@@ -50,8 +50,8 @@ The first episode of DOOM.
 - If you happen to own a copy of DOOM you can play the full version by copying your DOOM.WAD into `/share/games/doom`.
 
 ## dxcompress
-**Version:** 1.0  
-**Release date:** 2020-10-31  
+**Version:** 1.1  
+**Release date:** 2023-02-25  
 **Dependencies:** liblzma, libz
 
 My own compression/decompression utility.
